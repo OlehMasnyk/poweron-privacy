@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Політика конфіденційності — Світло Львів (PowerOn Lviv)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f3f4f7;
+      --card: #ffffff;
+      --text: #1b1c1f;
+      --muted: #5a5e68;
+      --accent: #d98910;
+      --border: #e1e4eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121316;
+        --card: #1e2024;
+        --text: #e6e7ea;
+        --muted: #9a9ea8;
+        --accent: #f5a623;
+        --border: #2d3038;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    .disclaimer {
+      background: rgba(245, 166, 35, 0.12);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Політика конфіденційності — «Світло Львів»</h1>
+    <p class="muted">Останнє оновлення: 14 грудня 2026 р. · Пакет застосунку: <code>ua.lviv.poweron</code></p>
+
+    <div class="disclaimer">
+      <strong>Застереження про відсутність афілійованості:</strong>
+      «Світло Львів» є незалежним неофіційним застосунком. Застосунок <strong>не пов'язаний</strong> із ПрАТ «Львівобленерго» або будь-якими державними чи комунальними установами України, не схвалений ними та не представляє їх.
+    </div>
+
+    <h2>1. Джерело інформації</h2>
+    <p>
+      Застосунок відображає публічно доступні графіки погодинних відключень електроенергії у Львівській області, які публікуються на офіційному вебсайті оператора системи розподілу ПрАТ «Львівобленерго»:
+      <a href="https://poweron.loe.lviv.ua" rel="noopener noreferrer">https://poweron.loe.lviv.ua</a>.
+    </p>
+
+    <h2>2. Збір та обробка персональних даних</h2>
+    <p>
+      Застосунок <strong>не збирає, не зберігає на зовнішніх серверах, не передає та не продає</strong> жодних персональних даних користувачів. Зокрема:
+    </p>
+    <ul>
+      <li>Реєстрація або вхід в обліковий запис не потрібні.</li>
+      <li>Застосунок не використовує сторонні аналітичні, рекламні чи трекінгові SDK.</li>
+      <li>Застосунок не має доступу до геолокації, контактів, камери, мікрофона чи особистих файлів.</li>
+    </ul>
+
+    <h2>3. Локальне зберігання даних на пристрої</h2>
+    <p>Виключно у локальній пам'яті вашого пристрою зберігаються:</p>
+    <ul>
+      <li>Обрана вами група відключень (наприклад, <code>1.1</code>) та закешований графік для роботи віджета і сповіщень про зміни.</li>
+      <li>У разі аварійного завершення роботи — технічний журнал помилки (stack trace) локально на пристрої, який ви за власним бажанням можете скопіювати; автоматично ці дані нікуди не надсилаються.</li>
+    </ul>
+    <p>Ви можете будь-коли видалити всі локальні дані, очистивши сховище застосунку в налаштуваннях Android або видаливши застосунок.</p>
+
+    <h2>4. Дозволи Android</h2>
+    <ul>
+      <li><strong>Інтернет та стан мережі</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — виключно для завантаження актуального графіка з офіційного ресурсу <code>api.loe.lviv.ua</code> по захищеному протоколу HTTPS.</li>
+      <li><strong>Сповіщення</strong> (<code>POST_NOTIFICATIONS</code>) — опційний дозвіл для інформування про зміни у графіку обраної вами групи.</li>
+      <li><strong>Запуск після перезавантаження</strong> (<code>RECEIVE_BOOT_COMPLETED</code>) — для відновлення періодичного фонового оновлення віджета через стандартний системний планувальник Android (<code>JobScheduler</code>).</li>
+    </ul>
+
+    <h2>5. Контакти</h2>
+    <p>
+      З питань щодо роботи застосунку або цієї Політики конфіденційності напишіть на
+      <a href="mailto:olegmasnik@gmail.com">olegmasnik@gmail.com</a>.
+    </p>
+
+    <hr>
+
+    <section lang="en">
+      <h1>Privacy Policy — Svitlo Lviv (PowerOn Lviv)</h1>
+      <p class="muted">Last updated: December 14, 2026 · Package ID: <code>ua.lviv.poweron</code></p>
+
+      <div class="disclaimer">
+        <strong>Non-Affiliation Disclaimer:</strong>
+        "Svitlo Lviv" is an independent, unofficial application. It is <strong>not affiliated with, endorsed by, or representative of</strong> PJSC "Lvivoblenergo" (ПрАТ «Львівобленерго») or any government or municipal entity.
+      </div>
+
+      <h2>1. Data Source</h2>
+      <p>
+        All power outage schedule information displayed in the app is retrieved directly from the publicly accessible official website of PJSC "Lvivoblenergo":
+        <a href="https://poweron.loe.lviv.ua" rel="noopener noreferrer">https://poweron.loe.lviv.ua</a>.
+      </p>
+
+      <h2>2. Personal Data Collection &amp; Sharing</h2>
+      <p>
+        This application <strong>does not collect, transmit, share, or sell</strong> any personal or sensitive user data:
+      </p>
+      <ul>
+        <li>No user accounts or sign-in are required.</li>
+        <li>No third-party analytics, advertising, or tracking SDKs are included.</li>
+        <li>No location, contacts, identifiers, or personal files are accessed or transmitted.</li>
+      </ul>
+
+      <h2>3. Local Device Storage</h2>
+      <p>
+        Your selected outage group and the most recently downloaded schedule are stored strictly locally on your device (via Android <code>SharedPreferences</code>) to render the home-screen widget and detect schedule updates. If an unexpected crash occurs, a crash trace is saved locally on your device for manual inspection and is never uploaded automatically. Clearing the app's storage or uninstalling the app permanently deletes all local data.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, email
+        <a href="mailto:olegmasnik@gmail.com">olegmasnik@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
